@@ -185,7 +185,7 @@ while running:
      screen.blit(score_text, (10, 10))
 
     if game_over1:
-         message = font.render("Game Over! BLUE LOST", True, RED)
+         message = font.render("Game Over! RED LOST", True, RED)
          screen.blit(message, (180, 160))
 
 
